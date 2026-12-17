@@ -47,10 +47,20 @@ async function increment(event) {
   throw new Error("The counter is busy");
 }
 
+function jsonValue(value) {
+  if (typeof value === "string") return value ? JSON.parse(value) : null;
+  if (Buffer.isBuffer(value) || value instanceof Uint8Array) {
+    const text = Buffer.from(value).toString("utf8");
+    return text ? JSON.parse(text) : null;
+  }
+  if (value && typeof value === "object") return value;
+  return null;
+}
+
 function eventName(req) {
   try {
-    const body = typeof req.body === "string" ? JSON.parse(req.body) : req.body;
-    return body && typeof body.event === "string" ? body.event : "";
+    const body = jsonValue(req.body);
+    return body && typeof body.event === "string" ? body.event.trim() : "";
   } catch {
     return "";
   }

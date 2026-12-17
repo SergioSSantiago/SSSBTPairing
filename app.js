@@ -259,9 +259,8 @@ async function loadStats() {
   } catch {
     /* The numbers appear on the next successful read. */
   }
-  if (!sessionStorage.getItem("sssbtpairing-visit")) {
+  if (!sessionStorage.getItem("sssbtpairing-visit") && await count("visits")) {
     sessionStorage.setItem("sssbtpairing-visit", "1");
-    await count("visit");
   }
 }
 
