@@ -75,6 +75,21 @@ h1 {
   background: var(--accent);
 }
 
+.notice {
+  margin: 0 0 16px;
+  padding: 14px 16px;
+  border-radius: 18px;
+  background: rgba(255, 178, 91, 0.12);
+  border: 1px solid rgba(255, 178, 91, 0.4);
+}
+
+.notice strong { color: var(--accent); }
+
+.hint {
+  margin: -4px 0 12px;
+  color: var(--muted);
+}
+
 .stage { display: grid; gap: 12px; }
 
 .step {
