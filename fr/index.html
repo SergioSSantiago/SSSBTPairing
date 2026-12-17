@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="fr-CH">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SSSBTPairing — Associer une DualShock 3 à la PSP Go sans PS3</title>
+  <meta name="description" content="Associe une DualShock 3 officielle à une PSP Go dans Chrome ou Edge. Sans PlayStation 3. La page écrit les deux adresses Bluetooth par USB.">
+  <meta name="author" content="Sergio SSantiago">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://sssbtpairing.vercel.app/fr/">
+  <link rel="alternate" hreflang="en" href="https://sssbtpairing.vercel.app/">
+  <link rel="alternate" hreflang="de-CH" href="https://sssbtpairing.vercel.app/de/">
+  <link rel="alternate" hreflang="fr-CH" href="https://sssbtpairing.vercel.app/fr/">
+  <link rel="alternate" hreflang="it-CH" href="https://sssbtpairing.vercel.app/it/">
+  <link rel="alternate" hreflang="rm" href="https://sssbtpairing.vercel.app/rm/">
+  <link rel="alternate" hreflang="x-default" href="https://sssbtpairing.vercel.app/">
+  <meta property="og:title" content="SSSBTPairing — Associer une DualShock 3 à la PSP Go sans PS3">
+  <meta property="og:description" content="Une DualShock 3 qui clignote n'apparaît pas dans la recherche Bluetooth de la PSP Go. Cette page écrit les deux adresses par USB, sans PlayStation 3.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://sssbtpairing.vercel.app/fr/">
+  <meta property="og:locale" content="fr_CH">
+  <link rel="stylesheet" href="/styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HowTo",
+    "name": "Associer une DualShock 3 à la PSP Go sans PlayStation 3",
+    "description": "Écrire l'adresse Bluetooth de la PSP Go dans une DualShock 3 officielle, puis l'adresse de la manette dans la PSP Go.",
+    "inLanguage": "fr-CH",
+    "author": { "@type": "Person", "name": "Sergio SSantiago", "url": "https://github.com/SergioSSantiago" },
+    "step": [
+      { "@type": "HowToStep", "name": "Ouvrir l'enregistrement", "text": "Sur la PSP Go, ouvrir les réglages Bluetooth et enregistrer une manette PS3. Brancher le câble USB sur cet écran." },
+      { "@type": "HowToStep", "name": "Connecter les deux appareils", "text": "Dans Chrome ou Edge, choisir la manette puis la PSP sans nom." },
+      { "@type": "HowToStep", "name": "Associer", "text": "Appuyer sur Associer, débrancher les deux câbles et appuyer sur PS." }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <main>
+    <p class="brand">SSSBTPairing</p>
+    <nav class="langs" aria-label="Langue">
+      <a href="/" hreflang="en" lang="en">English</a>
+      <a href="/de/" hreflang="de-CH" lang="de-CH">Deutsch</a>
+      <a href="/fr/" hreflang="fr-CH" lang="fr-CH" aria-current="page">Français</a>
+      <a href="/it/" hreflang="it-CH" lang="it-CH">Italiano</a>
+      <a href="/rm/" hreflang="rm" lang="rm">Rumantsch</a>
+    </nav>
+    <h1>Associer une DualShock 3 à la PSP Go sans PS3</h1>
+    <p class="lede">Une DualShock 3 qui clignote n'apparaît pas dans la recherche Bluetooth de la PSP Go. Elle appelle une adresse de console enregistrée dans la manette. Cette page écrit cette adresse, puis celle de la manette, par USB. Une PlayStation 3 n'est pas nécessaire.</p>
+
+    <h2>Ce qu'il faut</h2>
+    <ul>
+      <li>Une PSP Go.</li>
+      <li>Une DualShock 3 officielle. Son nom USB est <span class="fact">PLAYSTATION(R)3 Controller</span>.</li>
+      <li>Chrome ou Edge, et un câble USB pour chaque appareil.</li>
+    </ul>
+    <p>L'adresse affichée dans les informations système de la PSP est celle du Wi-Fi. Cette page lit l'adresse Bluetooth de la console.</p>
+
+    <h2>Sur la PSP Go</h2>
+    <ol>
+      <li>Ouvre les réglages Bluetooth et active le Bluetooth.</li>
+      <li>Ouvre la gestion des appareils et choisis d'enregistrer une manette PS3. Confirme.</li>
+      <li>Branche le câble USB sur cet écran. La PSP n'est plus un disque. Si l'ordinateur montre encore un disque nommé PSP, le navigateur ne peut pas l'ouvrir.</li>
+    </ol>
+
+    <h2>Sur cette page</h2>
+    <ol>
+      <li>Connecte la manette et choisis PLAYSTATION(R)3 Controller.</li>
+      <li>Connecte la PSP et choisis l'appareil sans nom.</li>
+      <li>Appuie sur Associer. L'adresse de la PSP est écrite dans la manette, puis l'adresse de la manette est écrite dans la PSP.</li>
+      <li>La PSP quitte le mode USB dès qu'elle accepte la manette. Le navigateur peut signaler un échec d'écriture. Débranche les deux câbles et appuie sur PS.</li>
+    </ol>
+
+    <section class="panel">
+      <h2>1. DualShock 3</h2>
+      <p>Branche la manette. La page lit son adresse et la console qu'elle appelle.</p>
+      <div class="row">
+        <button id="connect-ds3" type="button">Connecter la manette</button>
+        <span id="ds3-state" class="fact">non connectée</span>
+      </div>
+      <p class="fact">Manette : <span id="ds3-mac">—</span></p>
+      <p class="fact">Appelle : <span id="ds3-master">—</span></p>
+    </section>
+
+    <section class="panel">
+      <h2>2. PSP Go</h2>
+      <p>Reste sur l'écran d'enregistrement d'une manette PS3. Choisis l'appareil sans nom. L'appareil nommé est la manette.</p>
+      <div class="row">
+        <button id="connect-psp" type="button">Connecter la PSP Go</button>
+        <span id="psp-state" class="fact">non connectée</span>
+      </div>
+      <p class="fact">Appareil : <span id="psp-id">—</span></p>
+      <p class="fact">Adresse Bluetooth :</p>
+      <div class="row">
+        <input id="psp-mac" type="text" spellcheck="false" value="" placeholder="lue sur la PSP" autocomplete="off" aria-label="Adresse Bluetooth de la PSP">
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>3. Associer</h2>
+      <p>Cela écrit les deux adresses. Quand la PSP se déconnecte, débranche les deux câbles et appuie sur PS.</p>
+      <div class="row">
+        <button id="pair" type="button" disabled>Associer</button>
+      </div>
+      <p id="pair-result" class="fact"></p>
+    </section>
+
+    <section class="panel">
+      <h2>Journal</h2>
+      <p>Le journal reste dans ce navigateur. Envoyer le journal ne le transmet, adresses comprises, que lorsque tu appuies sur le bouton.</p>
+      <div class="row">
+        <button id="copy-log" class="secondary" type="button">Copier</button>
+        <button id="send-log" class="secondary" type="button">Envoyer le journal</button>
+        <span id="send-state" class="fact"></span>
+      </div>
+      <pre id="log"></pre>
+    </section>
+    <footer>
+      <p>SSSBTPairing par <a href="https://github.com/SergioSSantiago">Sergio SSantiago</a>. Sources et mode d'emploi sur <a href="https://github.com/SergioSSantiago/SSSBTPairing">GitHub</a>. Licence MIT.</p>
+    </footer>
+  </main>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>

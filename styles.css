@@ -1,0 +1,132 @@
+:root {
+  color-scheme: dark;
+  --bg: #12140f;
+  --panel: #1c2118;
+  --line: #34392c;
+  --text: #e7ecdf;
+  --muted: #a3aa96;
+  --accent: #d6e26a;
+  --bad: #ff8d7a;
+  --ok: #9ddeaf;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font: 16px/1.5 "Iowan Old Style", Palatino, "Palatino Linotype", serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+main {
+  max-width: 880px;
+  margin: 0 auto;
+  padding: 32px 20px 64px;
+}
+
+h1 {
+  font-size: 34px;
+  line-height: 1.1;
+  margin: 8px 0;
+}
+
+h2 { font-size: 20px; margin: 28px 0 8px; }
+
+p, li { max-width: 68ch; }
+
+a { color: var(--accent); }
+
+.brand {
+  margin: 0;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.langs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 16px 0 8px;
+}
+
+.langs a {
+  color: var(--text);
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+}
+
+.langs a[aria-current="page"] { border-bottom-color: var(--accent); }
+
+.lede { color: var(--muted); }
+
+.panel {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 16px;
+  margin-top: 16px;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+
+button, input { font: inherit; }
+
+button {
+  background: var(--accent);
+  color: #1a1c12;
+  border: 0;
+  border-radius: 8px;
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+button.secondary {
+  background: transparent;
+  color: var(--text);
+  border: 1px solid var(--line);
+}
+
+button:disabled { opacity: 0.45; cursor: not-allowed; }
+
+input[type="text"] {
+  background: #0e100c;
+  color: var(--text);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 8px 10px;
+  min-width: 240px;
+}
+
+.fact {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 14px;
+}
+
+.ok { color: var(--ok); }
+.bad { color: var(--bad); }
+
+#log {
+  margin: 0;
+  max-height: 280px;
+  overflow: auto;
+  white-space: pre-wrap;
+  word-break: break-word;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 12px;
+  line-height: 1.4;
+  color: #d5dcc8;
+}
+
+footer {
+  margin-top: 36px;
+  color: var(--muted);
+  font-size: 14px;
+}

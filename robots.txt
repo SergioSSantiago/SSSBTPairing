@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sssbtpairing.vercel.app/sitemap.xml
