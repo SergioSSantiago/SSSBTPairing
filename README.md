@@ -44,6 +44,7 @@ The Wi-Fi address shown in the PSP's System Information screen is not the Blueto
 - In the device list, the controller has a name and the PSP does not.
 - Pair again from the registration screen. The controller keeps the last address written into it.
 - Controllers that are not an official DualShock 3 are not supported. They do not answer the same USB reports.
+- **Reconnecting after pairing:** You only need this page once. To reconnect later, turn Bluetooth on and press **PS**. An official DualShock 3 is supported natively by the PSP Go and does not need any Bluetooth controller plugin. If a third-party Bluetooth controller plugin (such as PSPGoBT) is enabled, it can interfere with reconnecting and leave the PSP showing the controller as connected while the LEDs keep blinking. Disable the plugin, fully power off the PSP Go, turn it back on, and press **PS**.
 
 ## What the page sends
 
