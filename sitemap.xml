@@ -3,6 +3,17 @@
   <url>
     <loc>https://sssbtpairing.vercel.app/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://sssbtpairing.vercel.app/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sssbtpairing.vercel.app/es/"/>
+    <xhtml:link rel="alternate" hreflang="de-CH" href="https://sssbtpairing.vercel.app/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr-CH" href="https://sssbtpairing.vercel.app/fr/"/>
+    <xhtml:link rel="alternate" hreflang="it-CH" href="https://sssbtpairing.vercel.app/it/"/>
+    <xhtml:link rel="alternate" hreflang="rm" href="https://sssbtpairing.vercel.app/rm/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sssbtpairing.vercel.app/"/>
+  </url>
+  <url>
+    <loc>https://sssbtpairing.vercel.app/es/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sssbtpairing.vercel.app/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sssbtpairing.vercel.app/es/"/>
     <xhtml:link rel="alternate" hreflang="de-CH" href="https://sssbtpairing.vercel.app/de/"/>
     <xhtml:link rel="alternate" hreflang="fr-CH" href="https://sssbtpairing.vercel.app/fr/"/>
     <xhtml:link rel="alternate" hreflang="it-CH" href="https://sssbtpairing.vercel.app/it/"/>
@@ -12,6 +23,7 @@
   <url>
     <loc>https://sssbtpairing.vercel.app/de/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://sssbtpairing.vercel.app/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sssbtpairing.vercel.app/es/"/>
     <xhtml:link rel="alternate" hreflang="de-CH" href="https://sssbtpairing.vercel.app/de/"/>
     <xhtml:link rel="alternate" hreflang="fr-CH" href="https://sssbtpairing.vercel.app/fr/"/>
     <xhtml:link rel="alternate" hreflang="it-CH" href="https://sssbtpairing.vercel.app/it/"/>
@@ -21,6 +33,7 @@
   <url>
     <loc>https://sssbtpairing.vercel.app/fr/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://sssbtpairing.vercel.app/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sssbtpairing.vercel.app/es/"/>
     <xhtml:link rel="alternate" hreflang="de-CH" href="https://sssbtpairing.vercel.app/de/"/>
     <xhtml:link rel="alternate" hreflang="fr-CH" href="https://sssbtpairing.vercel.app/fr/"/>
     <xhtml:link rel="alternate" hreflang="it-CH" href="https://sssbtpairing.vercel.app/it/"/>
@@ -30,6 +43,7 @@
   <url>
     <loc>https://sssbtpairing.vercel.app/it/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://sssbtpairing.vercel.app/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sssbtpairing.vercel.app/es/"/>
     <xhtml:link rel="alternate" hreflang="de-CH" href="https://sssbtpairing.vercel.app/de/"/>
     <xhtml:link rel="alternate" hreflang="fr-CH" href="https://sssbtpairing.vercel.app/fr/"/>
     <xhtml:link rel="alternate" hreflang="it-CH" href="https://sssbtpairing.vercel.app/it/"/>
@@ -39,6 +53,7 @@
   <url>
     <loc>https://sssbtpairing.vercel.app/rm/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://sssbtpairing.vercel.app/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sssbtpairing.vercel.app/es/"/>
     <xhtml:link rel="alternate" hreflang="de-CH" href="https://sssbtpairing.vercel.app/de/"/>
     <xhtml:link rel="alternate" hreflang="fr-CH" href="https://sssbtpairing.vercel.app/fr/"/>
     <xhtml:link rel="alternate" hreflang="it-CH" href="https://sssbtpairing.vercel.app/it/"/>

@@ -16,6 +16,23 @@ export const messages = {
     pspReturned: "The PSP returned {stored}.",
     pairWorking: "Writing both addresses…",
   },
+  es: {
+    needHttps: "Abre esta página en Chrome o Edge con HTTPS.",
+    ds3Fallback: "DualShock 3",
+    addressUnknown: "No se ha leído la dirección",
+    pickedController: "Ese aparato es el mando. Elige la PSP, la que no tiene nombre.",
+    pspOpen: "PSP Go",
+    pairNeedMac: "Conecta primero la PSP para leer su dirección Bluetooth.",
+    pairNeedDs3: "Conecta primero el mando.",
+    pairNeedPsp: "Conecta primero la PSP en la pantalla de registro.",
+    pairNeedControllerMac: "No se ha leído la dirección del mando. Conéctalo otra vez.",
+    controllerMismatch: "El mando ha guardado {stored}. El emparejado se ha detenido.",
+    pspAlready: "La PSP ya tenía {mac}. Desenchufa los dos cables y pulsa PS.",
+    pspSaved: "La PSP ha guardado {mac}. Desenchufa los dos cables y pulsa PS.",
+    pspReleased: "La PSP ha soltado el USB. Desenchufa los dos cables y pulsa PS.",
+    pspReturned: "La PSP ha devuelto {stored}.",
+    pairWorking: "Escribiendo las dos direcciones…",
+  },
   de: {
     needHttps: "Öffne diese Seite in Chrome oder Edge über HTTPS.",
     ds3Fallback: "DualShock 3",
@@ -88,6 +105,7 @@ export const messages = {
 
 export function pageLang() {
   const raw = (document.documentElement.lang || "en").toLowerCase();
+  if (raw.startsWith("es")) return "es";
   if (raw.startsWith("de")) return "de";
   if (raw.startsWith("fr")) return "fr";
   if (raw.startsWith("it")) return "it";

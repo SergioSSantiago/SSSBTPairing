@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SSSBTPairing — DualShock 3 y PSP Go</title>
+  <meta name="description" content="Empareja un DualShock 3 con una PSP Go.">
+  <meta name="author" content="Sergio SSantiago">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://sssbtpairing.vercel.app/es/">
+  <link rel="alternate" hreflang="en" href="https://sssbtpairing.vercel.app/">
+  <link rel="alternate" hreflang="es" href="https://sssbtpairing.vercel.app/es/">
+  <link rel="alternate" hreflang="de-CH" href="https://sssbtpairing.vercel.app/de/">
+  <link rel="alternate" hreflang="fr-CH" href="https://sssbtpairing.vercel.app/fr/">
+  <link rel="alternate" hreflang="it-CH" href="https://sssbtpairing.vercel.app/it/">
+  <link rel="alternate" hreflang="rm" href="https://sssbtpairing.vercel.app/rm/">
+  <link rel="alternate" hreflang="x-default" href="https://sssbtpairing.vercel.app/">
+  <meta property="og:title" content="SSSBTPairing — DualShock 3 y PSP Go">
+  <meta property="og:description" content="Empareja un DualShock 3 con una PSP Go.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://sssbtpairing.vercel.app/es/">
+  <meta property="og:locale" content="es">
+  <link rel="stylesheet" href="/styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "SSSBTPairing",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "Chrome, Edge",
+    "inLanguage": "es",
+    "url": "https://sssbtpairing.vercel.app/es/",
+    "author": { "@type": "Person", "name": "Sergio SSantiago", "url": "https://github.com/SergioSSantiago" }
+  }
+  </script>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div>
+        <p class="mark">SSSBTPairing</p>
+        <h1>DualShock 3<br>y PSP Go</h1>
+      </div>
+      <nav class="langs" aria-label="Idioma">
+      <a href="/" hreflang="en" lang="en">English</a>
+      <a href="/es/" hreflang="es" lang="es" aria-current="page">Español</a>
+      <a href="/de/" hreflang="de-CH" lang="de-CH">Deutsch</a>
+      <a href="/fr/" hreflang="fr-CH" lang="fr-CH">Français</a>
+      <a href="/it/" hreflang="it-CH" lang="it-CH">Italiano</a>
+      <a href="/rm/" hreflang="rm" lang="rm">Rumantsch</a>
+      </nav>
+    </header>
+    <div class="stage">
+      <section class="step">
+        <div class="num">1</div>
+        <div>
+          <h2>DualShock 3</h2>
+          <div class="row">
+            <button id="connect-ds3" class="primary" type="button">Conectar mando</button>
+            <span id="ds3-state" class="fact">Sin conectar</span>
+          </div>
+          <div class="meta">
+            <p><span class="kicker">Mando</span><span id="ds3-mac" class="fact">—</span></p>
+            <p><span class="kicker">Llama a</span><span id="ds3-master" class="fact">—</span></p>
+          </div>
+        </div>
+      </section>
+      <section class="step">
+        <div class="num">2</div>
+        <div>
+          <h2>PSP Go</h2>
+          <div class="row">
+            <button id="connect-psp" class="primary" type="button">Conectar PSP Go</button>
+            <span id="psp-state" class="fact">Sin conectar</span>
+          </div>
+          <p class="wide"><span class="kicker">Aparato</span><span id="psp-id" class="fact">—</span></p>
+          <input id="psp-mac" type="text" spellcheck="false" value="" placeholder="Dirección" autocomplete="off" aria-label="Dirección">
+        </div>
+      </section>
+      <section class="step">
+        <div class="num">3</div>
+        <div>
+          <h2>Emparejar</h2>
+          <div class="pair">
+            <button id="pair" class="primary" type="button" disabled>Emparejar</button>
+            <p id="pair-result" class="fact"></p>
+          </div>
+        </div>
+      </section>
+    </div>
+    <details>
+      <summary>Registro</summary>
+      <div class="row">
+        <button id="copy-log" class="ghost" type="button">Copiar</button>
+        <button id="send-log" class="ghost" type="button">Enviar registro</button>
+        <span id="send-state" class="fact"></span>
+      </div>
+      <pre id="log"></pre>
+    </details>
+    <footer>
+      <p>SSSBTPairing de <a href="https://github.com/SergioSSantiago">Sergio SSantiago</a></p>
+    </footer>
+  </div>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>

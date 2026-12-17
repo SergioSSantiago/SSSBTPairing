@@ -6,7 +6,7 @@ Author: [Sergio SSantiago](https://github.com/SergioSSantiago)
 
 Live page: [https://sssbtpairing.vercel.app](https://sssbtpairing.vercel.app)
 
-The page is in English and in the four official languages of Switzerland: German, French, Italian, and Romansh.
+The page is in English, Spanish, and the four official languages of Switzerland: German, French, Italian, and Romansh.
 
 ## Why the PSP scan never lists the controller
 
