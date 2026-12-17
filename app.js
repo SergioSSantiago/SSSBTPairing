@@ -206,6 +206,7 @@ async function pair() {
   } catch (error) {
     log("psp-write-closed", { name: error.name, message: error.message, mac: formatMac(ds3Mac) });
     setText("#pair-result", t("pspReleased"), true);
+    pairingSucceeded();
     return;
   }
   try {
@@ -214,9 +215,53 @@ async function pair() {
     const ok = sameMac(stored, ds3Mac);
     log("psp-write-result", { ok, stored: stored ? formatMac(stored) : null, empty: isEmptyReport(back) });
     setText("#pair-result", ok ? t("pspSaved", { mac: formatMac(ds3Mac) }) : t("pspReturned", { stored: stored ? formatMac(stored) : hex(back) }), ok);
+    if (ok) pairingSucceeded();
   } catch (error) {
     log("psp-write-closed", { name: error.name, message: error.message, mac: formatMac(ds3Mac) });
     setText("#pair-result", t("pspReleased"), true);
+    pairingSucceeded();
+  }
+}
+
+function pairingSucceeded() {
+  const confirm = $("#confirm-pair");
+  confirm.hidden = false;
+  confirm.disabled = false;
+  count("paired");
+}
+
+function showStats(stats) {
+  if (!stats) return;
+  $("#stat-visits").textContent = String(stats.visits);
+  $("#stat-paired").textContent = String(stats.paired);
+  $("#stat-confirmed").textContent = String(stats.confirmed);
+}
+
+async function count(event) {
+  try {
+    const response = await fetch("/api/stats", {
+      method: "POST",
+      headers: { "content-type": "application/json" },
+      body: JSON.stringify({ event }),
+    });
+    if (!response.ok) return false;
+    showStats(await response.json());
+    return true;
+  } catch {
+    return false;
+  }
+}
+
+async function loadStats() {
+  try {
+    const response = await fetch("/api/stats", { cache: "no-store" });
+    if (response.ok) showStats(await response.json());
+  } catch {
+    /* The numbers appear on the next successful read. */
+  }
+  if (!sessionStorage.getItem("sssbtpairing-visit")) {
+    sessionStorage.setItem("sssbtpairing-visit", "1");
+    await count("visit");
   }
 }
 
@@ -241,6 +286,16 @@ guard("#connect-psp", connectPsp);
 guard("#pair", pair);
 $("#psp-mac").addEventListener("input", refreshPairButton);
 
+$("#confirm-pair").addEventListener("click", async () => {
+  const button = $("#confirm-pair");
+  button.disabled = true;
+  if (await count("confirmed")) {
+    setText("#pair-result", t("confirmedThanks"), true);
+    return;
+  }
+  button.disabled = false;
+});
+
 $("#copy-log").addEventListener("click", async () => {
   await navigator.clipboard.writeText(logEl.textContent);
   setText("#send-state", "ok", true);
@@ -256,4 +311,5 @@ $("#send-log").addEventListener("click", async () => {
 });
 
 requireSecure();
+loadStats();
 log("ready", { session, lang });

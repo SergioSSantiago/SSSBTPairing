@@ -55,6 +55,8 @@ Both devices speak Sony feature report `0xF5` on the registration screen.
 
 The log stays in the browser. **Send log** uploads it, including the two addresses, only when you press the button.
 
+The page shows three public numbers: visits, completed pairings, and pairings someone confirmed with **It worked**. To report a problem, use [GitHub issues](https://github.com/SergioSSantiago/SSSBTPairing/issues/new?template=problem.yml). Leave Bluetooth addresses out of the report.
+
 ## License
 
 [MIT](LICENSE). Copyright 2026 Sergio SSantiago.

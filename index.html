@@ -51,6 +51,11 @@
       </nav>
     </header>
     <p class="notice"><strong>Chrome or Edge.</strong> Firefox cannot talk to the controller or the PSP. This is the same procedure as pairing with a PlayStation 3.</p>
+    <ul class="stats">
+      <li><strong id="stat-visits">–</strong><span>Visits</span></li>
+      <li><strong id="stat-paired">–</strong><span>Pairings</span></li>
+      <li><strong id="stat-confirmed">–</strong><span>Confirmed</span></li>
+    </ul>
     <div class="stage">
       <section class="step">
         <div class="num">1</div>
@@ -89,6 +94,7 @@
             <button id="pair" class="primary" type="button" disabled>Pair</button>
             <p id="pair-result" class="fact"></p>
           </div>
+          <button id="confirm-pair" class="ghost" type="button" hidden>It worked</button>
         </div>
       </section>
     </div>
@@ -102,6 +108,7 @@
       <pre id="log"></pre>
     </details>
     <footer>
+      <p><a href="https://github.com/SergioSSantiago/SSSBTPairing/issues/new?template=problem.yml">Report a problem</a></p>
       <p>SSSBTPairing by <a href="https://github.com/SergioSSantiago">Sergio SSantiago</a></p>
     </footer>
   </div>

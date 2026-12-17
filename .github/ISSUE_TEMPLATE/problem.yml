@@ -1,0 +1,25 @@
+name: Pairing problem
+description: The page did not pair the DualShock 3 with the PSP Go
+title: "[pairing] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Write in any language. Leave out Bluetooth addresses.
+  - type: dropdown
+    id: browser
+    attributes:
+      label: Browser
+      options:
+        - Chrome
+        - Edge
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened
+      description: What you did, and what the page showed.
+    validations:
+      required: true

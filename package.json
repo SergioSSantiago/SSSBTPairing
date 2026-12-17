@@ -2,5 +2,8 @@
   "name": "sssbtpairing",
   "private": true,
   "type": "module",
-  "description": "Pair an official DualShock 3 with a PSP Go without a PlayStation 3."
+  "description": "Pair an official DualShock 3 with a PSP Go without a PlayStation 3.",
+  "dependencies": {
+    "@vercel/blob": "^2.9.0"
+  }
 }

@@ -15,6 +15,7 @@ export const messages = {
     pspReleased: "The PSP left USB mode. Unplug both cables and press PS.",
     pspReturned: "The PSP returned {stored}.",
     pairWorking: "Writing both addresses…",
+    confirmedThanks: "Counted. Thank you.",
   },
   es: {
     needHttps: "Abre esta página en Chrome o Edge con HTTPS.",
@@ -32,6 +33,7 @@ export const messages = {
     pspReleased: "La PSP ha soltado el USB. Desenchufa los dos cables y pulsa PS.",
     pspReturned: "La PSP ha devuelto {stored}.",
     pairWorking: "Escribiendo las dos direcciones…",
+    confirmedThanks: "Contado. Gracias.",
   },
   de: {
     needHttps: "Öffne diese Seite in Chrome oder Edge über HTTPS.",
@@ -49,6 +51,7 @@ export const messages = {
     pspReleased: "Die PSP hat den USB-Modus verlassen. Beide Kabel abziehen und PS drücken.",
     pspReturned: "Die PSP hat {stored} zurückgegeben.",
     pairWorking: "Beide Adressen werden geschrieben…",
+    confirmedThanks: "Gezählt. Danke.",
   },
   fr: {
     needHttps: "Ouvre cette page dans Chrome ou Edge en HTTPS.",
@@ -66,6 +69,7 @@ export const messages = {
     pspReleased: "La PSP a quitté le mode USB. Débranche les deux câbles et appuie sur PS.",
     pspReturned: "La PSP a renvoyé {stored}.",
     pairWorking: "Écriture des deux adresses…",
+    confirmedThanks: "Compté. Merci.",
   },
   it: {
     needHttps: "Apri questa pagina in Chrome o Edge tramite HTTPS.",
@@ -83,6 +87,7 @@ export const messages = {
     pspReleased: "La PSP ha lasciato la modalità USB. Scollega entrambi i cavi e premi PS.",
     pspReturned: "La PSP ha restituito {stored}.",
     pairWorking: "Scrittura dei due indirizzi…",
+    confirmedThanks: "Contato. Grazie.",
   },
   rm: {
     needHttps: "Avra questa pagina en Chrome u Edge cun HTTPS.",
@@ -100,6 +105,7 @@ export const messages = {
     pspReleased: "La PSP ha bandunà il modus USB. Stgatscha ils dus cabels e smatga PS.",
     pspReturned: "La PSP ha returnà {stored}.",
     pairWorking: "Scriver omaduas adressas…",
+    confirmedThanks: "Contà. Grazia.",
   },
 };
 

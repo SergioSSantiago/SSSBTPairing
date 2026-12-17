@@ -51,6 +51,11 @@
       </nav>
     </header>
     <p class="notice"><strong>Chrome oder Edge.</strong> Firefox kann weder mit dem Controller noch mit der PSP sprechen. Dasselbe Verfahren wie mit einer PlayStation 3.</p>
+    <ul class="stats">
+      <li><strong id="stat-visits">–</strong><span>Besuche</span></li>
+      <li><strong id="stat-paired">–</strong><span>Kopplungen</span></li>
+      <li><strong id="stat-confirmed">–</strong><span>Bestätigt</span></li>
+    </ul>
     <div class="stage">
       <section class="step">
         <div class="num">1</div>
@@ -89,6 +94,7 @@
             <button id="pair" class="primary" type="button" disabled>Koppeln</button>
             <p id="pair-result" class="fact"></p>
           </div>
+          <button id="confirm-pair" class="ghost" type="button" hidden>Es hat funktioniert</button>
         </div>
       </section>
     </div>
@@ -102,6 +108,7 @@
       <pre id="log"></pre>
     </details>
     <footer>
+      <p><a href="https://github.com/SergioSSantiago/SSSBTPairing/issues/new?template=problem.yml">Problem melden</a></p>
       <p>SSSBTPairing von <a href="https://github.com/SergioSSantiago">Sergio SSantiago</a></p>
     </footer>
   </div>
