@@ -4,11 +4,11 @@ import { applyStat, readStats } from "../stats.js";
 const PATH = "stats.json";
 
 function allow(req) {
-  const origin = req.headers.origin;
-  if (!origin) return true;
+  if (req.method === "GET") return true;
+  const origin = req.headers.origin || "";
   try {
-    const host = new URL(origin).hostname;
-    return host === "sssbtpairing.vercel.app" || host === "localhost" || host === "127.0.0.1" || (host.startsWith("sssbtpairing") && host.endsWith(".vercel.app"));
+    const url = new URL(origin);
+    return url.origin === "https://sssbtpairing.vercel.app" || url.hostname === "localhost" || url.hostname === "127.0.0.1";
   } catch {
     return false;
   }
